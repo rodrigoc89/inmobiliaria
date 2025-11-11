@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PremiumHomes - Inmobiliaria de Lujo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <div class="logo">
+            <i class="fas fa-building"></i>
+            <span>Premium<strong>Homes</strong></span>
+          </div>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#propiedades">Propiedades</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sobre-nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+          <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="hero-slider">
+        <div
+          class="hero-slide active"
+          style="
+            background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071');
+          "
+        >
+          <div class="hero-overlay"></div>
+        </div>
+        <div
+          class="hero-slide"
+          style="
+            background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075');
+          "
+        >
+          <div class="hero-overlay"></div>
+        </div>
+        <div
+          class="hero-slide"
+          style="
+            background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053');
+          "
+        >
+          <div class="hero-overlay"></div>
+        </div>
+      </div>
+      <div class="hero-content">
+        <div class="container">
+          <h1 class="hero-title">Encuentra el Hogar de tus Sueños</h1>
+          <p class="hero-subtitle">
+            Las mejores propiedades en venta y alquiler
+          </p>
+
+          <!-- Barra de búsqueda -->
+          <div class="search-box">
+            <div class="search-tabs">
+              <button class="search-tab active" data-type="comprar">
+                Comprar
+              </button>
+              <button class="search-tab" data-type="alquilar">Alquilar</button>
+            </div>
+            <div class="search-form">
+              <div class="search-field">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" placeholder="Ubicación" />
+              </div>
+              <div class="search-field">
+                <i class="fas fa-home"></i>
+                <select>
+                  <option>Tipo de propiedad</option>
+                  <option>Casa</option>
+                  <option>Apartamento</option>
+                  <option>Villa</option>
+                  <option>Oficina</option>
+                  <option>Local Comercial</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <i class="fas fa-dollar-sign"></i>
+                <select>
+                  <option>Rango de precio</option>
+                  <option>$50,000 - $100,000</option>
+                  <option>$100,000 - $200,000</option>
+                  <option>$200,000 - $500,000</option>
+                  <option>$500,000+</option>
+                </select>
+              </div>
+              <button class="search-btn">
+                <i class="fas fa-search"></i>
+                Buscar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <i class="fas fa-home"></i>
+            <div class="stat-number" data-target="1200">0</div>
+            <div class="stat-label">Propiedades</div>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-users"></i>
+            <div class="stat-number" data-target="850">0</div>
+            <div class="stat-label">Clientes Felices</div>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-award"></i>
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Años de Experiencia</div>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-trophy"></i>
+            <div class="stat-number" data-target="25">0</div>
+            <div class="stat-label">Premios Ganados</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propiedades Destacadas -->
+    <section class="properties" id="propiedades">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Propiedades Destacadas</span>
+          <h2 class="section-title">Nuestras Mejores Ofertas</h2>
+          <p class="section-description">
+            Descubre una selección exclusiva de propiedades premium
+          </p>
+        </div>
+
+        <div class="property-filters">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="venta">En Venta</button>
+          <button class="filter-btn" data-filter="alquiler">En Alquiler</button>
+          <button class="filter-btn" data-filter="destacado">Destacadas</button>
+          <button class="clear-filters-btn" style="display: none;">
+            <i class="fas fa-times"></i> Limpiar Filtros
+          </button>
+        </div>
+
+        <div class="properties-grid">
+          <!-- Propiedad 1 -->
+          <div class="property-card" data-category="venta destacado">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071"
+                alt="Villa Moderna"
+              />
+              <div class="property-badge">En Venta</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$450,000</div>
+              <h3 class="property-title">Villa Moderna con Vista al Mar</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Miami Beach, Florida
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 4 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 3 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 320 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+
+          <!-- Propiedad 2 -->
+          <div class="property-card" data-category="alquiler">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075"
+                alt="Apartamento Lujoso"
+              />
+              <div class="property-badge badge-rent">En Alquiler</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$3,500<span>/mes</span></div>
+              <h3 class="property-title">Apartamento Lujoso en el Centro</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Manhattan, New York
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 3 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 2 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 180 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+
+          <!-- Propiedad 3 -->
+          <div class="property-card" data-category="venta destacado">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053"
+                alt="Casa Contemporánea"
+              />
+              <div class="property-badge">En Venta</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$680,000</div>
+              <h3 class="property-title">Casa Contemporánea con Piscina</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Beverly Hills, California
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 5 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 4 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 450 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+
+          <!-- Propiedad 4 -->
+          <div class="property-card" data-category="alquiler">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070"
+                alt="Casa de Playa"
+              />
+              <div class="property-badge badge-rent">En Alquiler</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$5,200<span>/mes</span></div>
+              <h3 class="property-title">Casa de Playa Exclusiva</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Malibu, California
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 4 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 3 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 380 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+
+          <!-- Propiedad 5 -->
+          <div class="property-card" data-category="venta">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070"
+                alt="Penthouse Moderno"
+              />
+              <div class="property-badge">En Venta</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$890,000</div>
+              <h3 class="property-title">Penthouse Moderno con Terraza</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Chicago, Illinois
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 3 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 2 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 250 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+
+          <!-- Propiedad 6 -->
+          <div class="property-card" data-category="venta destacado">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070"
+                alt="Mansión Colonial"
+              />
+              <div class="property-badge">En Venta</div>
+              <div class="property-overlay">
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                <button class="btn-icon">
+                  <i class="fas fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="property-content">
+              <div class="property-price">$1,250,000</div>
+              <h3 class="property-title">Mansión Colonial con Jardines</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Boston, Massachusetts
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 6 Habitaciones</span>
+                <span><i class="fas fa-bath"></i> 5 Baños</span>
+                <span><i class="fas fa-ruler-combined"></i> 600 m²</span>
+              </div>
+              <button class="property-btn">Ver Detalles</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-50">
+          <button class="btn-primary-outline">Ver Todas las Propiedades</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Nuestros Servicios</span>
+          <h2 class="section-title">Servicios Profesionales</h2>
+          <p class="section-description">
+            Soluciones integrales para todas tus necesidades inmobiliarias
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-key"></i>
+            </div>
+            <h3>Venta de Propiedades</h3>
+            <p>
+              Te ayudamos a vender tu propiedad al mejor precio y en el menor
+              tiempo posible.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>Alquiler</h3>
+            <p>
+              Encuentra el inquilino perfecto o la propiedad ideal para
+              alquilar.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-search-dollar"></i>
+            </div>
+            <h3>Tasación Profesional</h3>
+            <p>Valoración precisa de tu propiedad por expertos certificados.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Inversión Inmobiliaria</h3>
+            <p>Asesoramiento estratégico para maximizar tu inversión.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <h3>Asesoría Legal</h3>
+            <p>Acompañamiento legal en todos los procesos de compra y venta.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Gestión de Propiedades</h3>
+            <p>Administración completa de tu propiedad sin preocupaciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Testimonios</span>
+          <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+        </div>
+
+        <div class="testimonials-slider">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Excelente servicio. Me ayudaron a encontrar la casa de mis sueños
+              en tiempo récord. El equipo es muy profesional y atento."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=1" alt="Cliente" />
+              <div>
+                <h4>Carlos Martínez</h4>
+                <span>Comprador</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Vendí mi apartamento en menos de un mes gracias a su estrategia
+              de marketing. Superaron todas mis expectativas."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=5" alt="Cliente" />
+              <div>
+                <h4>María González</h4>
+                <span>Vendedora</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Profesionalismo y dedicación en cada paso del proceso. Los
+              recomiendo totalmente para cualquier necesidad inmobiliaria."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=8" alt="Cliente" />
+              <div>
+                <h4>Roberto Silva</h4>
+                <span>Inversionista</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>¿Listo para Encontrar tu Próxima Propiedad?</h2>
+          <p>Contáctanos hoy y déjanos ayudarte a hacer realidad tus sueños</p>
+          <div class="cta-buttons">
+            <button class="btn-primary">Contactar Ahora</button>
+            <button class="btn-secondary">Ver Catálogo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <i class="fas fa-building"></i>
+              <span>Premium<strong>Homes</strong></span>
+            </div>
+            <p>
+              Tu socio de confianza en el mercado inmobiliario. Más de 15 años
+              ayudando a familias a encontrar su hogar ideal.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Enlaces Rápidos</h3>
+            <ul>
+              <li><a href="#propiedades">Propiedades</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Servicios</h3>
+            <ul>
+              <li><a href="#">Venta de Propiedades</a></li>
+              <li><a href="#">Alquiler</a></li>
+              <li><a href="#">Tasación</a></li>
+              <li><a href="#">Asesoría Legal</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contacto</h3>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad
+              </li>
+              <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> info@premiumhomes.com</li>
+              <li><i class="fas fa-clock"></i> Lun - Vie: 9:00 - 18:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 PremiumHomes. Todos los derechos reservados.</p>
+          <div class="footer-links">
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Términos y Condiciones</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo de Búsqueda - PremiumHomes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .demo-container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+        
+        .demo-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .demo-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .search-example {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .search-example:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .search-example:last-child {
+            margin-bottom: 0;
+        }
+        
+        .search-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .emoji {
+            font-size: 24px;
+        }
+        
+        .search-steps {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-left: 34px;
+        }
+        
+        .result {
+            color: #27ae60;
+            font-weight: 500;
+            margin-top: 5px;
+            margin-left: 34px;
+        }
+        
+        .btn-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .demo-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .demo-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .feature {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .feature-text {
+            color: #2c3e50;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        @media (max-width: 600px) {
+            .demo-container {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .subtitle {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-container">
+        <h1>🔍 Demo de Búsqueda Funcional</h1>
+        <p class="subtitle">Ejemplos prácticos para probar la búsqueda en PremiumHomes</p>
+        
+        <div class="demo-section">
+            <h2>🎯 Búsquedas Recomendadas</h2>
+            
+            <div class="search-example">
+                <div class="search-title">
+                    <span class="emoji">🏖️</span>
+                    <span>Propiedades en la Costa</span>
+                </div>
+                <div class="search-steps">
+                    1. Tab: <strong>Comprar</strong><br>
+                    2. Ubicación: <strong>Miami</strong><br>
+                    3. Clic en <strong>Buscar</strong>
+                </div>
+                <div class="result">✅ Resultado: Villa Moderna en Miami Beach</div>
+            </div>
+            
+            <div class="search-example">
+                <div class="search-title">
+                    <span class="emoji">🏙️</span>
+                    <span>Apartamentos de Lujo en Alquiler</span>
+                </div>
+                <div class="search-steps">
+                    1. Tab: <strong>Alquilar</strong><br>
+                    2. Tipo: <strong>Apartamento</strong><br>
+                    3. Clic en <strong>Buscar</strong>
+                </div>
+                <div class="result">✅ Resultado: Apartamento en Manhattan</div>
+            </div>
+            
+            <div class="search-example">
+                <div class="search-title">
+                    <span class="emoji">💰</span>
+                    <span>Propiedades Premium (+$500K)</span>
+                </div>
+                <div class="search-steps">
+                    1. Tab: <strong>Comprar</strong><br>
+                    2. Precio: <strong>$500,000+</strong><br>
+                    3. Clic en <strong>Buscar</strong>
+                </div>
+                <div class="result">✅ Resultado: 3 propiedades de alto valor</div>
+            </div>
+            
+            <div class="search-example">
+                <div class="search-title">
+                    <span class="emoji">🌴</span>
+                    <span>Todo en California</span>
+                </div>
+                <div class="search-steps">
+                    1. Ubicación: <strong>California</strong><br>
+                    2. Clic en <strong>Buscar</strong>
+                </div>
+                <div class="result">✅ Resultado: Beverly Hills y Malibu</div>
+            </div>
+            
+            <div class="search-example">
+                <div class="search-title">
+                    <span class="emoji">🏰</span>
+                    <span>Casas Familiares en Venta</span>
+                </div>
+                <div class="search-steps">
+                    1. Tab: <strong>Comprar</strong><br>
+                    2. Tipo: <strong>Casa</strong><br>
+                    3. Clic en <strong>Buscar</strong>
+                </div>
+                <div class="result">✅ Resultado: 3 casas disponibles</div>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>✨ Características de la Búsqueda</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">Filtrado Instantáneo</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <div class="feature-text">Múltiples Criterios</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">100% Responsive</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <div class="feature-text">Limpiar Filtros</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="btn-container">
+            <a href="index.html" class="demo-btn">🚀 Probar Ahora</a>
+        </div>
+    </div>
+</body>
+</html>
